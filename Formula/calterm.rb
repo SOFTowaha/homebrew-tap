@@ -1,8 +1,8 @@
 class Calterm < Formula
   desc "View your macOS Calendar in the terminal"
   homepage "https://github.com/SOFTowaha/calTerm"
-  url "https://github.com/SOFTowaha/calTerm/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "3f8df56cffd68602526148c47a4715438ea5d1009bad1825f0e4654b8d8b9e62"
+  url "https://github.com/SOFTowaha/calTerm/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "54ccedbb77d109d7830f5595596b62da78f0763c2ba7d4d86ec9fdfc57862d75"
   license "MIT"
   head "https://github.com/SOFTowaha/calTerm.git", branch: "main"
 
