@@ -1,8 +1,8 @@
 class Mailterm < Formula
   desc "Your macOS Mail in the terminal"
   homepage "https://github.com/SOFTowaha/mailTerm"
-  url "https://github.com/SOFTowaha/mailTerm/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "cb7078b9a1944944a8c43153f45a6643de759aa9e6b6cc43b86b27463c7927be"
+  url "https://github.com/SOFTowaha/mailTerm/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "614b02f4fcb00619fff0157084664c296b942d8d8a318a1238895cc2c781f834"
   license "MIT"
   head "https://github.com/SOFTowaha/mailTerm.git", branch: "main"
 
@@ -12,6 +12,7 @@ class Mailterm < Formula
   def install
     system "swift", "build", "--disable-sandbox", "--configuration", "release"
     bin.install ".build/release/mt"
+    man1.install "man/mt.1"
   end
 
   test do
