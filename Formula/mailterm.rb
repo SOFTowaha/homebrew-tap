@@ -1,8 +1,8 @@
 class Mailterm < Formula
   desc "Your macOS Mail in the terminal"
   homepage "https://github.com/SOFTowaha/mailTerm"
-  url "https://github.com/SOFTowaha/mailTerm/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "614b02f4fcb00619fff0157084664c296b942d8d8a318a1238895cc2c781f834"
+  url "https://github.com/SOFTowaha/mailTerm/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "bc5caffde46982c472b857a7b7bfc778115b78424cf73b7390d74385d44dd8bc"
   license "MIT"
   head "https://github.com/SOFTowaha/mailTerm.git", branch: "main"
 
